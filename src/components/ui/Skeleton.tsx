@@ -1,0 +1,17 @@
+import { cn } from "@/lib/utils";
+
+interface SkeletonProps {
+  className?: string;
+}
+
+export function Skeleton({ className }: SkeletonProps) {
+  return (
+    <div
+      className={cn(
+        "rounded-xl bg-white/[0.06] skeleton-pulse",
+        className,
+      )}
+      aria-hidden
+    />
+  );
+}
