@@ -1,5 +1,8 @@
 # NexusLearn — Student Dashboard
 
+**Live demo:** [student-dashboard-theta-gules.vercel.app](https://student-dashboard-theta-gules.vercel.app)  
+**Repository:** [github.com/harsha192005/student-dashboard](https://github.com/harsha192005/student-dashboard)
+
 A high-fidelity **Student Dashboard** prototype for the Frontend Intern Challenge: dark bento layout, Supabase-backed courses, and Framer Motion interactions with zero layout-shift animations.
 
 ## Tech stack
@@ -90,8 +93,10 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Deploy on Vercel
 
+**Live app:** [https://student-dashboard-theta-gules.vercel.app](https://student-dashboard-theta-gules.vercel.app)
+
 1. Push to a public GitHub repository.
-2. Import the repo in Vercel.
+2. Import the repo in Vercel (or connect the existing `student-dashboard` project).
 3. Add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in project settings.
 4. Deploy.
 
